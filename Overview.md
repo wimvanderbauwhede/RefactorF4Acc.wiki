@@ -1,0 +1,1 @@
+[PDF](https://github.com/wimvanderbauwhede/RefactorF4Acc/blob/master/slides_RefactorF4Acc.pdf?raw=true)
