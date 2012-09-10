@@ -1,1 +1,1 @@
-Welcome to the RefactorF4Acc wiki!
+[Slides of my talk about Refactor4FAcc at AOGS-2012](https://github.com/wimvanderbauwhede/RefactorF4Acc/blob/master/slides_RefactorF4Acc.pdf?raw=true)
