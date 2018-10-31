@@ -1,1 +1,1 @@
-[Slides of my talk about Refactor4FAcc at AOGS-2012](https://github.com/wimvanderbauwhede/RefactorF4Acc/blob/master/slides_RefactorF4Acc.pdf?raw=true)
+[Slides of my talk about Refactor4FAcc at AOGS-2012](https://github.com/wimvanderbauwhede/RefactorF4Acc/blob/master/docs/slides_RefactorF4Acc.pdf)
