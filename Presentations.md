@@ -1,1 +1,2 @@
-[Slides of my talk about Refactor4FAcc at AOGS-2012](https://github.com/wimvanderbauwhede/RefactorF4Acc/blob/master/docs/slides_RefactorF4Acc.pdf)
+- [Slides of my talk about Refactor4FAcc at AOGS-2012](https://github.com/wimvanderbauwhede/RefactorF4Acc/blob/master/docs/slides_RefactorF4Acc.pdf)
+- [Slides of my presentation at ParCFD2017](https://github.com/wimvanderbauwhede/RefactorF4Acc/blob/master/docs/pres_ParCFD2017.pdf)
