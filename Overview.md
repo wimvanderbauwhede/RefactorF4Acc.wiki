@@ -1,1 +1,1 @@
-[PDF](https://github.com/wimvanderbauwhede/RefactorF4Acc/blob/master/slides_RefactorF4Acc.pdf?raw=true)
+[Slides of my presentation at ParCFD2017](https://github.com/wimvanderbauwhede/RefactorF4Acc/blob/master/docs/pres_ParCFD2017.pdf)
